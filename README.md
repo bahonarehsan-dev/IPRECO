@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/ipreco.png" alt="IPRECO - Passive Recon Tool" width="600">
+</p>
+
 # IPRECO
 
 Modular CLI for WHOIS, Shodan, and Censys lookups on one or more IPv4 addresses. Install with `pip install .`; then run `ipreco` or `ip-reco` from any directory.
